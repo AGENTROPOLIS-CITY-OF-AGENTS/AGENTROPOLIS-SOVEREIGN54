@@ -1,0 +1,55 @@
+{
+  "version": "sovereign54/adapters/1",
+  "execution_enabled": false,
+  "mainnet_allowed": false,
+  "adapters": [
+    {
+      "id": "offline-directory",
+      "status": "implemented"
+    },
+    {
+      "id": "bitcoin",
+      "status": "proposed"
+    },
+    {
+      "id": "xrpl",
+      "status": "proposed"
+    },
+    {
+      "id": "evm",
+      "status": "proposed"
+    },
+    {
+      "id": "base",
+      "status": "proposed"
+    },
+    {
+      "id": "solana",
+      "status": "proposed"
+    },
+    {
+      "id": "arc",
+      "status": "proposed"
+    },
+    {
+      "id": "hedera",
+      "status": "proposed"
+    },
+    {
+      "id": "stellar",
+      "status": "proposed"
+    },
+    {
+      "id": "ipfs",
+      "status": "proposed"
+    },
+    {
+      "id": "arweave",
+      "status": "proposed"
+    },
+    {
+      "id": "filecoin",
+      "status": "proposed"
+    }
+  ]
+}
